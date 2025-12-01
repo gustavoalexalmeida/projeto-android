@@ -1,0 +1,198 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@font-face {
+    font-family:'android' ;
+    src: url('../fontes/android.otf') format('opentype');
+}
+
+
+header{
+
+}
+
+:root{
+    --cor0: #c5ebd6;
+    --cor1: #83e1ad;
+    --cor2: #3ddc84;
+    --cor3: #2fa866;
+    --cor4: #1a5c37;
+    --cor5: #063d1e;
+
+    --fonte-padrao: Arial, Helvetica, sans-serif;
+    --fonte-destaque:  "Bebas Neue", sans-serif;
+    --fonte-android: 'android', cursive;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: var(--cor0);
+    font-family:var(--fonte-padrao);
+   
+}
+
+p{
+    text-indent: 20px;
+    padding: 15px 0px;
+    text-align: justify;
+    line-height: 2em;
+   
+}
+
+header{
+    background-image: linear-gradient(to bottom, #3ddc84, #2fa866, #1a5c37, #063d1e);
+min-height: 150px;
+padding-top: 40px;
+}
+
+header > h1{
+    color: white;
+  font-family: var(--fonte-destaque);
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+ header p{
+color: white;
+text-align: center;
+font-size: 1.2em;
+margin-bottom: 20px;
+
+ }
+
+nav{
+    background-color: var(--cor5);
+    padding: 10px;
+
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--cor1);
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+nav > a:hover{
+    color: var(--cor5);
+    background-color: var(--cor2);
+  
+    transition-duration: 1s;
+}
+main{
+    background-color: white;
+    min-width: 320px;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.123);
+}
+
+main h1,h2{
+    color: var(--cor4);
+    font-weight: normal;
+    font-family: var(--fonte-android);
+}
+
+
+main h2{
+background-image: linear-gradient(to right, var(--cor1), transparent);
+text-indent: 8px;
+}
+
+
+main img{
+    width: 100%;
+}
+
+.imagens{
+    width:initial;
+}
+
+#bugdroid{
+    display: block;
+    margin: auto;
+    min-width: 400px;
+    max-width: 600px;
+}
+
+#video{
+    background-color: var(--cor5);
+    padding: 10px;
+    padding-bottom: 59%;
+    margin: 0px -20px 30px -20px ;
+    position: relative;
+}
+
+#video > iframe{
+position: absolute;
+top: 5%;
+left: 5%;
+width: 90%;
+height: 90%;
+}
+
+main a{
+    text-decoration: none;
+    color: var(--cor4);
+    background-color: var(--cor1);
+    font-weight: bold;
+    padding: 2px 5px;
+}
+
+main a:hover{
+    text-decoration: underline;
+    color:var(--cor3) ;
+}
+strong{
+    color: var(--cor3);
+}
+
+aside{
+    background-color: var(--cor0);
+   border-radius: 10px;
+   padding: 0px 10px 10px 10px;
+ 
+}
+aside h3{
+    color: white;
+    background-color: var(--cor3);
+    font: normal normal 1.5em var(--fonte-destaque);
+    padding: 10px;
+    margin: -10px -10px 0px -10px;
+     border-top-left-radius: 10px;
+    border-top-right-radius:10px ;
+
+}
+aside ul{
+    list-style-position: inside;
+    columns: 2;
+    list-style-type: disc;
+     }
+footer{
+    background-color: var(--cor5);
+    color: white;
+   padding: 5px;
+}
+footer p{
+    text-align: center;
+    font-size: 0.8em;
+    padding: 0px 5px;
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+footer a:hover{
+    text-decoration: underline;
+    color: var(--cor1);
+}
